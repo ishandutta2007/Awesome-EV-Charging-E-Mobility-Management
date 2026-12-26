@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07131f"/>
+      <stop offset="50%" stop-color="#0b2239"/>
+      <stop offset="100%" stop-color="#071b26"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5a0"/>
+      <stop offset="100%" stop-color="#00d9f5"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#13344f" stroke-width="1" opacity="0.4"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Elements (kept behind text) -->
+  <g opacity="0.35">
+    <circle cx="160" cy="70" r="65" fill="#00f5a0" opacity="0.15">
+      <animate attributeName="r" values="60;80;60" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1040" cy="230" r="85" fill="#00d9f5" opacity="0.15">
+      <animate attributeName="r" values="80;105;80" dur="7s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated EV Energy Flow Paths -->
+    <path d="M 40 240 Q 300 180 600 240 T 1160 220" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-dasharray="12 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-44" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 40 60 Q 350 110 650 55 T 1160 75" fill="none" stroke="#00d9f5" stroke-width="1.5" stroke-dasharray="8 12" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="0" to="40" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Foreground Text Backdrop for Guaranteed Readability -->
+  <rect x="80" y="55" width="1040" height="190" rx="14" fill="#07131f" fill-opacity="0.78" stroke="#1b4d70" stroke-width="1.5"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      ⚡ Awesome EV Charging &amp; E-Mobility Management
+    </text>
+    <text x="600" y="178" font-size="18" font-weight="500" fill="#9be7ff">
+      Curated SaaS CPMS Platforms &amp; Open-Source OCPP / ISO 15118 / OCPI Ecosystem
+    </text>
+    <text x="600" y="214" font-size="14" font-weight="600" fill="#00f5a0" letter-spacing="1.2">
+      OCPP 1.6J • OCPP 2.0.1 / 2.1 • ISO 15118 PLUG &amp; CHARGE • OCPI ROAMING • SMART DLM
+    </text>
+  </g>
+</svg>
