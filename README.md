@@ -61,7 +61,7 @@ The global **EV Charging Management Software (CPMS)** market is valued at approx
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars, descending.*
+*Sorted by GitHub_Stars, descending.*
 
 - **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Open-source workflow automation platform used by CPOs to orchestrate OCPP webhook alerts, Slack/Teams charger-offline notifications, CRM sync, and automated billing triggers.
@@ -140,7 +140,7 @@ The global **EV Charging Management Software (CPMS)** market is valued at approx
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add your SaaS platform (with Company Size, Starting Pricing, and Free Tier/Trial Limits) or Open-Source project (with Star badge).
+2. Add your SaaS platform (with Company Size, Starting Pricing, and Free Tier/Trial Limits) or Open-Source project (with Stars_Badge).
 3. Submit a Pull Request with a brief, factual description.
 
 ---
@@ -163,4 +163,4 @@ Thank you for exploring this curated list! If you found it useful, please consid
 
 ## ⚠️ Disclaimer
 
-Pricing, company valuations, and open-source star counts are compiled from public sources and are subject to change. Always verify current terms directly with the respective vendor or repository.
+Pricing, company valuations, and open-source Stars_Counts are compiled from public sources and are subject to change. Always verify current terms directly with the respective vendor or repository.
