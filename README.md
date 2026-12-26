@@ -147,7 +147,17 @@ The global **EV Charging Management Software (CPMS)** market is valued at approx
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-EV-Charging-E-Mobility-Management&type=Date)](https://star-history.com/#ishandutta2007/Awesome-EV-Charging-E-Mobility-Management&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-EV-Charging-E-Mobility-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-EV-Charging-E-Mobility-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring this curated list! If you found it useful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new EV charging & e-mobility resources
+- 📢 **Sharing** it with your team and community
+- ☕ **[Sponsor / Buy me a coffee on GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
