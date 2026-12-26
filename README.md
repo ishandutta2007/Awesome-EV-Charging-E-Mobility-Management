@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP E-Mobility](https://sap.com)**  
-
-  Cloud-native EV charging and e-mobility management solution built on SAP BTP enabling Charge Point Operators, fleets, and enterprises to manage chargers, reimbursement workflows, and SAP S/4HANA billing.
-
-
-
-- **[ChargePoint](https://chargepoint.com)**  
-
-  Global EV charging network and cloud management platform offering commercial AC/DC hardware, fleet depot optimization, driver mobile apps, and 24/7 station monitoring.
-
-
-
-- **[EVBox (Everon)](https://evbox.com)**  
-
-  Enterprise EV charging hardware and cloud management platform delivering OCPP-compliant station operations, split-billing for home/workplace charging, and roaming network connectivity.
-
-
-
-- **[Driivz (by Vontier)](https://driivz.com)**  
-
-  End-to-end EV charging and smart energy management SaaS powering large-scale CPOs and utilities with self-healing charger diagnostics, dynamic load management, and complex billing tariffs.
-
-
-
-- **[Monta](https://monta.com)**  
-
-  Modern EV charging operating platform connecting Charge Point Operators, installers, fleets, and EV drivers with automated pricing rules, sponsored home charging, and roaming hubs.
-
-
-
-- **[Virta](https://virta.global)**  
-
-  Global EV charging platform and energy ecosystem combining charger management, Vehicle-to-Grid (V2G) demand-response services, roaming, and white-label driver apps.
-
-
-
-- **[AMPECO](https://ampeco.com)**  
-
-  White-label, hardware-agnostic EV charging management platform built for large CPOs, utilities, and fleets featuring full OCPP 2.0.1 support, OCPI roaming, and extensible APIs.
-
-
-
-- **[Shell Recharge Solutions (formerly Greenlots)](https://shell.com)**  
-
-  Enterprise EV charging software and network operations platform managing public fast-charging corridors, commercial workplaces, and utility-grade load management.
-
-
-
-- **[Wevo Energy](https://wevo.energy)**  
-
-  AI-driven EV charging software specializing in high-density multi-unit residential, workplace, and fleet depot charging with real-time dynamic load balancing and solar integration.
-
-
-
-- **[Blink Charging (Blink Network)](https://blinkcharging.com)**  
-
-  Turnkey EV charging operator and cloud network platform managing Level 2 and DC fast chargers across commercial, municipal, and fleet locations worldwide.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[SAP E-Mobility](https://sap.com)** | Cloud-native EV charging and e-mobility management solution built on SAP BTP enabling Charge Point Operators, fleets, and enterprises to manage chargers, reimbursement workflows, and SAP S/4HANA billing. | Enterprise quote (SAP BTP consumption/subscription-based per connected charge point) | **14-day basic trial** (shared tenant with pre-populated sample data; excludes admin rights, customization, master data management, and external integrations) |
+| **[ChargePoint](https://chargepoint.com)** | Global EV charging network and cloud management platform offering commercial AC/DC hardware, fleet depot optimization, driver mobile apps, and 24/7 station monitoring. | **$200–$280/port/year** (Base/Power Plans); **$300–$500+/port/year** (Commercial/Enterprise) | **No self-serve free trial** (hardware-tied subscription; Essential tier on select hardware like CPF50 waives upfront fee via driver session fee share; sales demo only) |
+| **[EVBox (Everon)](https://evbox.com)** | Enterprise EV charging hardware and cloud management platform delivering OCPP-compliant station operations, split-billing for home/workplace charging, and roaming network connectivity. | **Discontinued** (Everon software platform wound down; chargers must be repointed via OCPP) | **Discontinued** (no active free tier or trial; legacy Everon subscriptions ended) |
+| **[Driivz (by Vontier)](https://driivz.com)** | End-to-end EV charging and smart energy management SaaS powering large-scale CPOs and utilities with self-healing charger diagnostics, dynamic load management, and complex billing tariffs. | **~$600–$800/port/year** (industry benchmark for enterprise quote-based deployments) | **No free trial or freemium tier** (custom product demo & consultation only) |
+| **[Monta](https://monta.com)** | Modern EV charging operating platform connecting Charge Point Operators, installers, fleets, and EV drivers with automated pricing rules, sponsored home charging, and roaming hubs. | **€300/year** (Starter, up to 200 charge points + 5% tx fee); **€500/mo + €5/AC or €8/DC socket/mo** (Advanced + 2% tx fee) | **Free forever for personal/home use** (up to **3 charge points** via Monta Charge App) |
+| **[Virta](https://virta.global)** | Global EV charging platform and energy ecosystem combining charger management, Vehicle-to-Grid (V2G) demand-response services, roaming, and white-label driver apps. | **Enterprise quote** (monthly platform fee + per-socket or per-kWh usage fee; hardware bundles include up to 36 months) | **No self-serve free trial** (evaluation terms & demos available via sales inquiry) |
+| **[AMPECO](https://ampeco.com)** | White-label, hardware-agnostic EV charging management platform built for large CPOs, utilities, and fleets featuring full OCPP 2.0.1 support, OCPI roaming, and extensible APIs. | **Enterprise quote** (custom-quoted based on network size and selected modules) | **No self-serve free trial** (guided live software demo available on request) |
+| **[Shell Recharge Solutions (formerly Greenlots)](https://shell.com)** | Enterprise EV charging software and network operations platform managing public fast-charging corridors, commercial workplaces, and utility-grade load management. | **Enterprise quote** (recurring SaaS fee per port/connector via SKY platform) | **No public free trial** (custom pilot or demo available through enterprise sales) |
+| **[Wevo Energy](https://wevo.energy)** | AI-driven EV charging software specializing in high-density multi-unit residential, workplace, and fleet depot charging with real-time dynamic load balancing and solar integration. | **€3.99/charger/month** (self-service, no setup fees or long-term minimum) | **30-day free trial** (full self-service access with no setup fee) |
+| **[Blink Charging (Blink Network)](https://blinkcharging.com)** | Turnkey EV charging operator and cloud network platform managing Level 2 and DC fast chargers across commercial, municipal, and fleet locations worldwide. | **$20/port/month** ($240/port/yr) for Level 2; **$40/port/month** ($480/port/yr) for DC Fast Chargers | **No free trial** (network connectivity & 24/7 NOC fees apply from hardware activation) |
 
 
 
